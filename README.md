@@ -39,10 +39,18 @@ Screenshots are saved to `Pictures\QuickShot` by default. You can change this fr
 SHA-256 of the official **v1.0** `QuickShot.exe`:
 
 ```
-125db013926401c7993cf269db19c0a092d8ee61b886909635474aa9fa0764f2
+471871daecc09b11e29e359ff2775255eda87214656efdfcb40e179ac8a73f79
 ```
 
 Check it in PowerShell with `Get-FileHash QuickShot.exe`. Modified copies of the program refuse to start.
+
+## Support
+
+QuickShot is free. If it saves you time, you can buy the author a coffee ☕
+
+**[paypal.me/lingyouliyu](https://paypal.me/lingyouliyu)**
+
+You can also click the **❤ Sponsor** button at the top of this page, or choose **☕ Support the author** in the tray menu. Thank you!
 
 ## License
 
